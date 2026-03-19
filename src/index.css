@@ -1,0 +1,147 @@
+:root {
+  --text: #514a5a;
+  --text-h: #0c0a12;
+  --bg: #ffffff;
+  --bg2: #fafafa;
+  --surface: #ffffff;
+  --border: #e7e5ea;
+  --accent: #7c3aed;
+  --accent2: #06b6d4;
+  --theme1: #7c3aed;
+  --theme2: #06b6d4;
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+  --shadow-soft:
+    rgba(0, 0, 0, 0.06) 0 10px 24px -12px,
+    rgba(0, 0, 0, 0.03) 0 4px 10px -6px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/150% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #a8afbd;
+    --text-h: #f2f4f8;
+    --bg: #0f1116;
+    --bg2: #0b0d12;
+    --surface: #141826;
+    --border: #242a3a;
+    --accent: #a78bfa;
+    --accent2: #22d3ee;
+    --theme1: #a78bfa;
+    --theme2: #22d3ee;
+    --shadow:
+      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+    --shadow-soft:
+      rgba(0, 0, 0, 0.4) 0 10px 24px -12px,
+      rgba(0, 0, 0, 0.25) 0 4px 10px -6px;
+  }
+}
+
+:root[data-theme='pink'] {
+  --accent: #ec4899;
+  --accent2: #f472b6;
+  --theme1: #ec4899;
+  --theme2: #f472b6;
+}
+
+:root[data-theme='red'] {
+  --accent: #ef4444;
+  --accent2: #fb7185;
+  --theme1: #ef4444;
+  --theme2: #fb7185;
+}
+
+:root[data-theme='blue'] {
+  --accent: #3b82f6;
+  --accent2: #06b6d4;
+  --theme1: #3b82f6;
+  --theme2: #06b6d4;
+}
+
+:root[data-theme='green'] {
+  --accent: #22c55e;
+  --accent2: #10b981;
+  --theme1: #22c55e;
+  --theme2: #10b981;
+}
+
+:root[data-theme='orange'] {
+  --accent: #f97316;
+  --accent2: #f59e0b;
+  --theme1: #f97316;
+  --theme2: #f59e0b;
+}
+
+:root[data-theme='yellow'] {
+  --accent: #eab308;
+  --accent2: #f97316;
+  --theme1: #eab308;
+  --theme2: #f97316;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  background: #000;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 54px;
+  letter-spacing: -1.2px;
+  line-height: 1.05;
+  margin: 0;
+}
+h2 {
+  font-size: 24px;
+  line-height: 1.2;
+  letter-spacing: -0.24px;
+  margin: 0;
+}
+p {
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+}
+
+@media (max-width: 1024px) {
+  h1 {
+    font-size: 36px;
+  }
+  h2 {
+    font-size: 20px;
+  }
+}
